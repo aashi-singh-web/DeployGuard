@@ -21,9 +21,11 @@ DeployGuard is a MERN stack application that combines automated GitHub repositor
 
 - Readiness Score: Calculated by combining automated and manual check results to determine the GO, REVIEW or NO-GO decision.
 
-- API Limitation: Repeated scans may exhaust GitHub's API rate limit. Manual checks remain editable for unapproved releases, but approval requires a successful repository scan.
+- API Limitation: Repeated scans may exhaust GitHub's API rate limit. Manual checks remain editable for unapproved releases, but approval requires a successful repository scan. If it says Github API limit exceeded TRY AGAIN after 10mins. Still you can pass manual checks.
 
 DeployGuard assesses deployment readiness; it does not execute tests or perform actual deployments.
+
+## DEMO VIDEO https://drive.google.com/file/d/1Plnbd6nPXsPrdc3KMD7cAGyiiYiAysSi/view?usp=sharing
 
 ## Tech Stack
 
